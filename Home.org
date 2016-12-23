@@ -1,3 +1,3 @@
-Programs to support of verification of votes, especially Risk Limiting Audits (RLA).
+Programs to support verification of votes, especially Risk Limiting Audits (RLA).
 
 + [[Requirements]]
