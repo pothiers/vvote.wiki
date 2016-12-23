@@ -1,4 +1,5 @@
 1. Read directly from Excel (LVR) file
 1. Must work with and without the "Serial Number" column in place.
-1. In vote-for-N contest, all N cells for one row of context must either be blank, or all non-blank. It is an error if there is a mix.
-1. Order of contests in output should match order given in input (LVR) file
+1. In vote-for-N race, all N cells for one row of race must either be blank, or all non-blank. It is an error if there is a mix.
+1. It is an error if more than one cell in the row for a vote-for-N race have the same value.
+1. Order of races in output should match order given in input (LVR) file
