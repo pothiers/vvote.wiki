@@ -3,3 +3,6 @@
 1. In vote-for-N race, all N cells for one row of race must either be blank, or all non-blank. It is an error if there is a mix.
 1. It is an error if more than one cell in the row for a vote-for-N race have the same value.
 1. Order of races in output should match order given in input (LVR) file
+1. Compare our calculated counts to SOVC
+1. Process list of LVR files OR provide program to concatenate list of them into one.
+1. Tests (smoke, unit, regression)
