@@ -1,3 +1,16 @@
 Programs to support verification of votes, especially Risk Limiting Audits (RLA).
 
+To install, if your vvote repo is in ~/sandbox/vvote, then:
+
+: cd ~/sandbox/vvote
+: git pull
+: source venv/bin/activate
+: pip install -r requirements.txt
+: python3 setup.py install
+: # Then stuff like
+: countvote -h
+: # etc.
+
+
+
 + [[Requirements]]
