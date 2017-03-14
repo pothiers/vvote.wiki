@@ -12,6 +12,6 @@ To install, if your vvote repo is in ~/sandbox/vvote, then:
 : # etc.
 
 
-
++ [[Usage]]
 + [[Requirements]]
 + [[Definitions]]
