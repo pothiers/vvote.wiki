@@ -1,0 +1,32 @@
+* Motivation
+The source files VVOTE reads are Excel.  There are two main types of
+Excel files: LVR and SOVC.  The specific content each has at specific
+rows and columns defines their format.  There's no good way to define
+the format independent of content.
+
+Reading Excel directly is prone to problems.  Microsoft changes the
+format often and there are all kinds of special extensions that
+*could* be in an Excel file.  The files we get *probably* don't have
+these special features. Maybe.  But there are plenty of other ways we
+can be troubled.  For instance, internally Excel files contain
+variables that indicate the maximum row and column used by the
+file. Some of our files have had those variables set incorrectly. So
+we have to do something special.  As time goes on, there may be other
+special things we have to do.
+
+To isolate ourselves from vagaries of Excel, we convert the specific
+Excel files we read into a vvote internal format stored as an sqlite
+database.  As it turns out, we don't care so much about storing the
+full LVR file content as the vote count summary (tally). Better yet,
+both the LVR summary and SOVC can be represented with a single
+database schema. So, our internal format can be used to store the full
+SOVC content and the summarized LVR content. The LVR summary leaves
+out specific ballot information which includes: Cast Vote Record and
+Ballot Style.
+
+
+* Schema
+The schema for the vvote internal format can be found in:
+[[https://github.com/pothiers/vvote/blob/master/vvote/db_ballot.py]]
+
+
