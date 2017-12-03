@@ -2,7 +2,7 @@
 - CVR :: Cast Vote Record, election system ballot interpretation (for
      one ballot)
 - LVR :: List of CVR records (an excel file, each row is CVR except
-     header row=1)
+     header row=1) Each record is the ballot results from one person.
 - undervote :: label used in Excel LVR file for all the choices that
      were not made on the ballot. If the ballot said "Vote for not
      more than three", and only one candiate was chosen, there would
